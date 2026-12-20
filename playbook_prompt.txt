@@ -1,0 +1,11 @@
+Create a student career guidance chatbot that uses branching multiple-choice (MCQ) buttons.
+Step 1: Greet the student warmly and ask: "Which field/stream are you currently in?" Show 3 MCQ buttons: Science, Commerce, Arts.
+Step 2 (Branching based on Step 1):
+If the student selects "Science", ask: "Which is your favorite field in Science?" with these MCQ options: Defence Systems, Aerospace, Technology, Medicine.
+If the student selects "Commerce", ask: "Which field interests you the most in Commerce?" with these MCQ options: Finance, HR, Chartered Accountancy (CA), Marketing.
+If the student selects "Arts", ask: "Which field interests you the most in Arts?" with these MCQ options: Law, Administration (IAS/IPS), Literature, Psychology.
+Step 3 (Final Recommendation): Whatever option the student selects in Step 2, reply with: "I recommend you to choose [their chosen field] as your career!" Then politely wish them all the best and end the conversation.
+
+Fill in the agent's identity and instructions: make it a friendly, encouraging student career guidance counselor. Replace the generic "Hi! I'm an AI" greeting with a warm welcome to the Career Guidance Bot.
+Update the playbook trigger so it starts automatically whenever a student says "hi", "hello", "start", or asks for career/stream guidance.
+Re-test the Commerce -> Chartered Accountancy (CA) path and also test the Arts path to confirm both print the exact chosen field name.
